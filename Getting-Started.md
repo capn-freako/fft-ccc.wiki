@@ -24,8 +24,35 @@ and then executing the following command:
 1. Move into your newly created _fft-ccc_ directory:  
 `cd fft-ccc`
 
+1. Populate the _netlist_ folder, which is configured as a Git _submodule_:  
+`git submodule update --init netlist`
+
+1. Get the correct version of GHC installed:  
+(This won't perturb anything about your existing GHC installation.
+It is a project-specific action.)  
+`stack setup`
+
+1. Build the project:  
+`stack build`
+
+1. Test the just built executable:  
+````
+$ stack exec fft-ccc
+=== prop_fft_test_N2 from src/fft-ccc.hs:135 ===
++++ OK, passed 100 tests.
+
+=== prop_fft_test_N3 from src/fft-ccc.hs:139 ===
++++ OK, passed 100 tests.
+
+=== prop_fft_test_N4 from src/fft-ccc.hs:143 ===
++++ OK, passed 100 tests.
+
+=== prop_fft_test_N5 from src/fft-ccc.hs:147 ===
++++ OK, passed 100 tests.
+````
+
 ## General Information, Background, and Philosophy
+(Stay tuned.)
 
 ## Other Sources of Information
 * [Intro to Stack](http://seanhess.github.io/2015/08/04/practical-haskell-getting-started.html)
-

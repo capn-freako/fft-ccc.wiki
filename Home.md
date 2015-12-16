@@ -4,6 +4,7 @@ Welcome to the fft-ccc wiki!
 - [Introduction](#introduction)
 - [Getting Started](https://github.com/capn-freako/fft-ccc/wiki/Getting-Started)
 - [The Fast Fourier Transform](https://github.com/capn-freako/fft-ccc/wiki/The-Fast-Fourier-Transform)
+- [Project History](#history)
 
 ## Introduction
 The _fft-ccc_ project started as an attempt to automate the drawing of
@@ -36,3 +37,5 @@ steer the treeviz/fft-ccc project, is as follows:
 |Nov 12, 2015|Dave delivers [_FFT via Circat 2_](https://github.com/capn-freako/treeviz/blob/master/talks/FFT_via_Circat_2.pdf) talk at the [San Francisco Haskell Meetup](http://www.meetup.com/Bay-Area-Haskell-Users-Group/).|
 |Nov 13, 2015|Ryan Orendorff joins the effort, interested in extending the work to [_non-uniform_ FFT calculations](http://people.ee.duke.edu/~qhliu/Presentations/NUFFT_UMD_2004.pdf), very useful in medical imaging.|
 |Nov 19, 2015|Dave creates the fft-ccc repository on GitHub and publishes some _Getting Started_ instructions, to try and ease Ryan's integration, as well as help others interested in joining the effort.|
+|Nov 21, 2015|Conal announces an amazing breakthrough: he has implemented the FFT, using functor composition.|
+|Dec 16, 2015|Dave posts an IHaskell notebook, along with its accompanying HTML, chronicling the historical development of the project, up to and including Conal's recent breakthrough.|

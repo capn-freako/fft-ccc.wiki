@@ -4,7 +4,7 @@ Welcome to the fft-ccc wiki!
 - [Introduction](#introduction)
 - [Getting Started](https://github.com/capn-freako/fft-ccc/wiki/Getting-Started)
 - [The Fast Fourier Transform](https://github.com/capn-freako/fft-ccc/wiki/The-Fast-Fourier-Transform)
-- [Project History](#history)
+- [Project History](http://htmlpreview.github.com/?https://github.com/capn-freako/fft-ccc/blob/master/Conals_FFT.html)
 
 ## Introduction
 The _fft-ccc_ project started as an attempt to automate the drawing of
